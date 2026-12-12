@@ -6,3 +6,4 @@
 //
 // BLE address: 68:09:47:5B:51:A5
 //EC:E3:34:DB:87:BE //мій
+1C:C3:AB:B9:8C:FE // Nicoll
